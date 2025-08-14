@@ -14,3 +14,29 @@ Designed for large-scale address-to-latitude/longitude conversion with high effi
 - Optimized with **PgBouncer connection pooling** for PostgreSQL.
 
 ---
+
+🏗️ How It Works
+
+Each address is sent as a request to the local Nominatim API endpoint.
+
+Requests are handled concurrently using asyncio and aiohttp.
+
+Responses are validated; failed lookups are retried with exponential backoff.
+
+Results are saved incrementally to avoid memory issues.
+
+PostgreSQL backend performance is improved with PgBouncer pooling.
+
+📊 Skills Demonstrated
+
+Python (asyncio, aiohttp, pandas)
+
+Large-scale data processing
+
+REST API interaction
+
+PostgreSQL + Nominatim
+
+Performance optimization & batching
+
+Fault tolerance (retries, logging)
